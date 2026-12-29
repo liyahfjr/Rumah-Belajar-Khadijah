@@ -658,6 +658,16 @@ body {
   transition: all 0.3s ease;
 }
 
+.program-list {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 30px;
+}
+
+.program-list p {
+  margin-bottom: 10px;
+}
+
 .info3 a:hover {
   color: #a3a878;
   transform: scale(1.1);
